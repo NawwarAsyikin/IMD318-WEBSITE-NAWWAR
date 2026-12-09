@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <!-- Google Fonts: Menggunakan font bulat retro yang mirip dalam gambar -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&family=Syne:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/mini me.jpg">
+</head>
+<body>
+
+<!-- Navigasi gaya minimalis atas -->
+<nav class="navbar">
+    <div class="nav-links">
+        <a href="index.html" class="nav-item active">HOME</a>
+        <a href="aboutme.html" class="nav-item">ABOUT ME</a>
+        <a href="education.html" class="nav-item">EDUCATION</a>
+        <a href="experience.html" class="nav-item">EXPERIENCE</a>
+        <a href="family.html" class="nav-item">FAMILY</a>
+        <a href="gallery.html" class="nav-item">GALLERY</a>
+    </div>
+</nav>
+
+<!-- SEKSYEN 1: Hero Banner (Oren & Krim) -->
+<section class="hero-section">
+    <div class="hero-image-container">
+        <!-- Bingkai bentuk berombak menggunakan clip-path CSS -->
+        <div class="wavy-frame">
+            <img src="images/joyride.jpg" alt="Joyride">
+        </div>
+        <div class="retro-star star-1">✦</div>
+        <div class="retro-star star-2">✦</div>
+    </div>
+    
+    <div class="hero-text-container">
+        <span class="sub-badge">★ Welcome To My World</span>
+        <h1>Welcome to My<br><span class="highlight-text">Website!</span></h1>
+        <p>
+            Welcome to my little corner of the internet! ♡ Get to know me through my stories, interests and memories.
+        </p>
+        <a href="aboutme.html" class="retro-btn">let's go!</a>
+    </div>
+</section>
+
+<!-- SEKSYEN 2: Marquee Bergerak (Pink) -->
+<div class="marquee-banner">
+    <div class="marquee-content">
+        Work with me to rediscover your inner glow. ★ Get to know me through my stories. ★ Work with me to rediscover your inner glow. ★
+    </div>
+</div>
+
+<!-- SEKSYEN 3: Kad Grid/Galeri Mini (Oren Terang) -->
+<section class="grid-section">
+    <div class="grid-container">
+        
+        <div class="grid-card">
+            <div class="flower-icon">✿</div>
+            <h3>For Revenge Konsert</h3>
+            <div class="wavy-frame-mini">
+                <img src="images/for revenge konsert.jpg" alt="forrevengekonsert">
+            </div>
+            <a href="gallery.html" class="card-btn">view</a>
+        </div>
+
+        <div class="grid-card">
+            <div class="flower-icon">✿</div>
+            <h3>Nadin Amizah Konsert</h3>
+            <div class="wavy-frame-mini">
+                <img src="images/nadin amizah konsert.jpg" alt="nadinamizahkonsert">
+            </div>
+            <a href="gallery.html" class="card-btn">view</a>
+        </div> 
+
+    </div>
+</section>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Social Media</title>
+
+    <!-- Instagram Icon -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Connect CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Social Media Section -->
+    <section class="social-section">
+
+        <div class="social-card">
+
+            <div class="social-icon">
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <h2>Let's Connect!</h2>
+
+            <p>
+                Follow me on Instagram and get to know
+                more about me. Let's share memories
+                and stay connected!
+            </p>
+
+            <a href="https://www.instagram.com/nawaasyie._/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="instagram-button">
+
+                <i class="fa-brands fa-instagram"></i>
+                @nawaasyie._
+
+            </a>
+
+            <div class="social-footer">
+                Made with love ♡
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Digital Clock -->
+<section class="clock-section">
+    <div class="clock-card">
+        <h2>♡ Current Time ♡</h2>
+        <div id="clock">00:00:00</div>
+        <p id="date"></p>
+    </div>
+</section>
+
+<script>
+function updateClock() {
+    const now = new Date();
+
+    const time = now.toLocaleTimeString('en-MY', {
+        timeZone: 'Asia/Kuala_Lumpur',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+    });
+
+    const date = now.toLocaleDateString('en-MY', {
+        timeZone: 'Asia/Kuala_Lumpur',
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+
+    document.getElementById("clock").textContent = time;
+    document.getElementById("date").textContent = date;
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+</script>
+
+</body>
+</html>
+
+
+<!-- SEKSYEN 4: Footer Corak Kotak-Kotak (Checkerboard) -->
+<footer class="retro-footer">
+    <div class="footer-card">
+        <h2>let's hang out!</h2>
+        <p>🌷 Thank you for visiting my website! 🌷</p>
+        <p class="author">Statement of Responsibility: Maintained and authored by <strong>NawwarAsyikin</strong></p>
+        <p class="date-info">Site Created: Oct 2026 | Last Updated: Nov 31ˢᵗ, 2026</p>
+    </div>
+</footer>
+
+<!-- Back to Top Button -->
+<a href="#top" class="back-to-top">↑</a>
+
+<body id="top">
+</html>
